@@ -52,3 +52,4 @@ submit*.sh
 qual.sh
 
 collectors/
+data/compounds
